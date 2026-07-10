@@ -1,20 +1,7 @@
-"""
-data_logger.py
-
-Módulo de registro (Data Logging) para el sistema de detección de somnolencia.
-Genera un archivo CSV por sesión de prueba, con una fila por frame procesado,
-listo para ser analizado posteriormente en Google Colab (pandas / matplotlib).
-
-Se usa igual en las tres fases del prototipo (ALFA, FASE1, FASE2); lo único
-que cambia es el parámetro `prototype` que se le pasa al instanciarlo, para
-poder concatenar y comparar los tres datasets después.
-"""
-
 import csv
 import os
 import time
 from datetime import datetime
-
 
 class DataLogger:
 

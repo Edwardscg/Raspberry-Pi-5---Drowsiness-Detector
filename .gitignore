@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Logs generados por pruebas
+logs/
+*.csv
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Temporales
+*.tmp
+*.bak
